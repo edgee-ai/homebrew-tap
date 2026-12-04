@@ -1,16 +1,16 @@
 class Edgee < Formula
   desc "Edgee's CLI that runs in your terminal"
   homepage "https://github.com/edgee-ai/edgee"
-  version "0.19.0"
+  version "0.19.1"
   license "Apache-2.0"
   head "https://github.com/edgee-ai/edgee.git", branch: "main"
 
   # SHA256 checksums by platform
   SHA256_BY_PLATFORM = {
-    "aarch64-apple-darwin" => "3cb827c40e36e9bb599353bc8a5078dd1a5bb99099e93639ff0bd3a387b1fc73",
-    "x86_64-apple-darwin" => "444f012d9ce6c4066326807b4e335cf17e259e55f4ca7910d82118a6c7da3941",
-    "aarch64-unknown-linux-gnu" => "2964412677fb4b8696adea20e40776b7cbf92a40c497ef1c9c107bd53407ce43",
-    "x86_64-unknown-linux-gnu" => "f43c132351f998355e2f364bc5c795540505e0b8221067b4e60cbd05168db707"
+    "aarch64-apple-darwin" => "f9498f6d8bee881d74f64550202f43e1ae066e6d965966504e5b59023d366627",
+    "x86_64-apple-darwin" => "06cd67f529ce5257ff585013f94ece9595c2cfad3d72c3ceac5f506936cbdaaf",
+    "aarch64-unknown-linux-gnu" => "121aaf04bae2c00bb7dba2e66df93db7ef419f0b15511549fba376993d7c7312",
+    "x86_64-unknown-linux-gnu" => "a56aef41b20a29be68ccf78c72eb8ced0000833e42895516d0c590846edd544a"
   }.freeze
 
   on_macos do
